@@ -1,0 +1,23 @@
+h1 {
+ color: #333;
+}
+
+#result {
+ font-weight: bold;
+ color: #333;
+ font-family: Arial, sans-serif;
+ font-size: 60px;
+ text-align: center;
+}
+
+body {
+ font-family: Arial, sans-serif;
+ background-color: #f4f4f9;
+ text-align: center;
+ margin: 0 auto; 
+}
+
+
+
+
+

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">                          
+    <title>Temperature Forecast</title>
+
+   <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <h2 id="forecastTitle">Temperature Forecast</h2>
+
+    <div class="city-selection">
+        <label for="city">Select a City:</label>
+            <select id="city">
+            <option value="Chicago">Chicago</option>
+            <option value="New York">New York</option>
+            <option value="Los Angeles">Los Angeles</option>
+            <option value="Miami">Miami</option>
+            <option value="Dallas">Dallas</option>
+        </select>
+    </div>
+
+    <p id="currentTemperature" aria-live="polite"></p>
+
+    <div class="temperature-guide">
+        <p><strong>Temperature Color Guide:</strong></p>
+        <ul>
+            <li>Dark blue for cooler temperatures (50°F and below).</li>
+            <li>Light blue for moderate temperatures (51°F to 75°F).</li>
+            <li>Red for hot temperatures (above 75°F).</li>
+        </ul>
+    </div>
+
+    <div class="chart-container">
+        <canvas id="weatherChart"></canvas>
+    </div>
+
+    <p id="status" role="status" aria-live="polite"></p>
+
+    <h2>Credits</h2>
+    <p>This weather forecast visualization was created by Your Name.</p>
+    <p>
+        The JavaScript was generated with the assistance of ChatGPT,
+        an AI language model developed by OpenAI, in 2026.
+    </p>
+
+    <script src="script.js"></script>
+</body>
+</html>
